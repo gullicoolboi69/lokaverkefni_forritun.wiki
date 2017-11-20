@@ -7,3 +7,6 @@
 ## Guðlaugur
 17.11.2017 - Bjó til valmynd,git og teningakast.
 
+
+## Ingólfur - Guðlaugur
+ 20.11.2017 - Kom bardaganum í lag.
