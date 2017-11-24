@@ -4,9 +4,11 @@
 
 ## Ingólfur
 17.11.2017 - Bjó til Klassa og teninga kastið fyrir nagdýrinn
+24.11.2017 - Kom rottonum og hamstrinum í gang
 ## Guðlaugur
 17.11.2017 - Bjó til valmynd,git og teningakast.
 
 
 ## Ingólfur - Guðlaugur
  20.11.2017 - Kom bardaganum í lag.
+
