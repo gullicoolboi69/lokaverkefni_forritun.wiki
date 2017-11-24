@@ -3,10 +3,13 @@
 # Dagbók fyrir vinnuferlið
 
 ## Ingólfur
-17.11.2017 - Bjó til Klassa og teninga kastið fyrir nagdýrinn
-24.11.2017 - Kom rottonum og hamstrinum í gang
+*17.11.2017 - Bjó til Klassa og teninga kastið fyrir nagdýrinn
+
+*24.11.2017 - Kom rottonum og hamstrinum í gang
 ## Guðlaugur
-17.11.2017 - Bjó til valmynd,git og teningakast.
+*17.11.2017 - Bjó til valmynd,git og teningakast.
+
+*24.11.2017 - Náði að stoppa leikinn svo að spilarinn gæti unnið leikinn og smá fínpússun
 
 
 ## Ingólfur - Guðlaugur
