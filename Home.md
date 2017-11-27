@@ -6,6 +6,8 @@
 * 17.11.2017 - Bjó til Klassa og teninga kastið fyrir nagdýrinn
 
 * 24.11.2017 - Kom rottonum og hamstrinum í gang
+
+* 27.11.2017 - Setti inn hvassar tennur og þyngd.
 ## Guðlaugur
 * 17.11.2017 - Bjó til valmynd,git og teningakast.
 
