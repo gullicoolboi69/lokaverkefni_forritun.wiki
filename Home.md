@@ -13,6 +13,8 @@
 
 * 24.11.2017 - Náði að stoppa leikinn svo að spilarinn gæti unnið leikinn og smá fínpússun
 
+* 1.12.2017 - Fínpússun á kóða
+
 
 ## Ingólfur - Guðlaugur
  20.11.2017 - Kom bardaganum í lag.
