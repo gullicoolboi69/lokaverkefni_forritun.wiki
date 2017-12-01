@@ -13,7 +13,7 @@
 
 * 24.11.2017 - Náði að stoppa leikinn svo að spilarinn gæti unnið leikinn og smá fínpússun
 
-* 1.12.2017 - Fínpússun á kóða
+* 1.12.2017 - Fínpússun á kóða bætti við reglum í verkefnið sem heitir "reglurNagdyr"
 
 
 ## Ingólfur - Guðlaugur
