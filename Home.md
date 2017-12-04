@@ -15,6 +15,8 @@
 
 * 1.12.2017 - Fínpússun á kóða og bætti við reglum í verkefnið sem heitir "reglurNagdyr"
 
+* 4.12.2017 - Lét reglurnar inn.
+
 
 ## Ingólfur - Guðlaugur
 * 20.11.2017 - Kom bardaganum í lag.
