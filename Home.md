@@ -17,6 +17,7 @@
 
 
 ## Ingólfur - Guðlaugur
- 20.11.2017 - Kom bardaganum í lag.
- 1.12.2017 - Komum player 2 í gang.
+* 20.11.2017 - Kom bardaganum í lag.
+
+* 1.12.2017 - Komum player 2 í gang.
 
