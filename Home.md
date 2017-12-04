@@ -23,5 +23,6 @@
 
 * 1.12.2017 - Komum player 2 í gang.
 
-* 4.12.2017 - Létum reglurnar inn.
+* 4.12.2017 - Létum reglurnar inn. Settum #Comment og kláruðum verkefnið
+
 
