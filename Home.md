@@ -8,6 +8,7 @@
 * 24.11.2017 - Kom rottonum og hamstrinum í gang
 
 * 27.11.2017 - Setti inn hvassar tennur og þyngd.
+
 ## Guðlaugur
 * 17.11.2017 - Bjó til valmynd,git og teningakast.
 
@@ -15,11 +16,12 @@
 
 * 1.12.2017 - Fínpússun á kóða og bætti við reglum í verkefnið sem heitir "reglurNagdyr"
 
-* 4.12.2017 - Lét reglurnar inn.
 
 
 ## Ingólfur - Guðlaugur
-* 20.11.2017 - Kom bardaganum í lag.
+* 20.11.2017 - Komum bardaganum í lag.
 
 * 1.12.2017 - Komum player 2 í gang.
+
+* 4.12.2017 - Létum reglurnar inn.
 
